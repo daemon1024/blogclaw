@@ -1,5 +1,7 @@
 # blogclaw
 
+![blogclaw](https://lh3.googleusercontent.com/gg/AMW1TPqGEMcoWJqIwRMllztMhn2nJf4yekV1TIylAy6vZgQtv4SJZEdeOI30hTvM86ahedzLXTa4cyMBbeK1s5Y--QHo1rjcBpXzuaUb0-3mzY41WROgdfi8Qzkwuz_rXqPSWA1tQlgpw9cgwEnYNiEy-3PdLNlkbEOy3212tweVMB6_MHHAft0=s1024-rj-mp2)
+
 An [OpenClaw](https://openclaw.dev) skill that runs a full blog pipeline — from mining your GitHub activity for generalizable techniques to publishing posts and generating social media copy.
 
 ## Pipeline
